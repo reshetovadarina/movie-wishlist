@@ -45,7 +45,7 @@ https://github.com/reshetovadarina/Movie_Wishlist/blob/main/movie_wishlist.gif
 
 ## 🔗 Посилання на Live Demo
 
-Побачити проект у дії та протестувати його роботу наживо можна на GitHub Pages: https://reshetovadarina.github.io/Movie_Wishlist/
+Побачити проект у дії та протестувати його роботу наживо можна на GitHub Pages: https://reshetovadarina.github.io/movie-wishlist/
 
 ## 🔑 Примітка про API-ключ
 
