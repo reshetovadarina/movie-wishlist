@@ -4,8 +4,7 @@
 
 ## 📱 Демонстрація
 
-https://github.com/reshetovadarina/Movie_Wishlist/blob/main/movie_wishlist.gif
-
+https://github.com/reshetovadarina/movie-wishlist/blob/main/travelweatherplanner.gif
 ## ⚡ Можливості додатку
 
 - **Керування списком:** додавання фільмів вручну із зазначенням назви, року випуску, жанру та статусу перегляду.
