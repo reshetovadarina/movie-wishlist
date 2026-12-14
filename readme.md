@@ -1,56 +1,56 @@
 # Movie Wishlist 🎬
 
-Сучасний модульний веб-додаток для створення персонального списку бажаних фільмів із можливістю інтеграції та пошуку у світовій базі кінематографа OMDb API.
+A modern modular web app for creating a personal movie wishlist, with search and integration with the global **OMDb API** movie database.
 
-## 📱 Демонстрація
+## 📱 Demo
 
 https://github.com/reshetovadarina/movie-wishlist/blob/main/travelweatherplanner.gif
-## ⚡ Можливості додатку
 
-- **Керування списком:** додавання фільмів вручну із зазначенням назви, року випуску, жанру та статусу перегляду.
-- **Інтеграція з OMDb API:** асинхронний пошук фільмів за назвою та відображення отриманих даних (постер, назва, рік).
-- **Збереження з API:** можливість додавати знайдені фільми до локального списку.
-- **Збереження стану:** автоматичний запис списку фільмів та обраної теми у `localStorage`.
-- **Безпека даних:** дані виводяться через `textContent`, щоб уникнути XSS-атак.
-- **Адаптивна верстка:** інтерфейс оптимізовано під мобільні екрани за допомогою CSS Flexbox та медіазапитів (`@media`).
-- **Доступність (A11y):** використання семантичних тегів `<label>` для полів форми ручного додавання та налаштування видимості фокусу клавіатури.
-- **Зміна теми:** перемикання між світлим та темним режимами інтерфейсу.
+## ⚡Features
 
-## 🛠️ Стек технологій
+* **List management:** Add movies manually with their title, release year, genre, and watch status.
+* **OMDb API integration:** Search for movies by title asynchronously and view their details (poster, title, year).
+* **Save from API:** Add found movies directly to your local wishlist.
+* **State saving:** Automatically save your movie list and chosen theme to `localStorage`.
+* **Data security:** Render data using `textContent` to prevent XSS attacks.
+* **Responsive design:** The layout is optimized for mobile screens using CSS Flexbox and media queries (`@media`).
+* **Accessibility (A11y):** Uses semantic `<label>` tags for manual form inputs and clear keyboard focus outlines.
+* **Theme toggle:** Switch between light and dark UI modes.
 
-- **HTML5** (Семантична доступна верстка)
-- **CSS3** (Custom Scrollbars, Transitions, Media Queries)
-- **Vanilla JavaScript** (Чистий JS без сторонніх бібліотек)
-- **ES6+ Modules** (Модульна архітектура проекту)
-- **OMDb API** (Світова база даних фільмів)
+## 🛠️ Tech Stack
 
-## 📂 Структура проекту
+* **HTML5** (Semantic and accessible markup)
+* **CSS3** (Custom Scrollbars, Transitions, Media Queries)
+* **Vanilla JavaScript** (Pure JS without third-party libraries)
+* **ES6+ Modules** (Modular project structure)
+* **OMDb API** (Global movie database)
 
-У корені проекту залишаються виключно головна сторінка інтерфейсу та документація. Усі допоміжні файли структуровані за відповідними каталогами:
+## 📂 Project Structure
 
-- `index.html` — Семантичний каркас сторінки та форми без інлайн-стилів (знаходиться в корені).
-- `README.md` — Головна інструкція, опис екосистеми та документація проекту (знаходиться в корені).
-- `css/` — Спеціалізована папка для стилів:
-  - `css/style.css` — Глобальний файл оформлення, адаптивні медіазапити, анімації та класи темної теми.
-- `js/` — Ізольована папка для логіки та ES-модулів додатка:
-  - `js/script.js` — Головна точка входу, яка ініціалізує додаток та запускає старт програми.
-  - `js/events.js` — Обробники подій клавіатури, миші та перемикання вкладок, які зв'язують модулі докупи.
-  - `js/state.js` — Ізольоване керування масивом даних, збереження стану та чиста робота з `localStorage`.
-  - `js/render.js` — Відмальовування елементів інтерфейсу, карток фільмів, тостів та повідомлень завантаження в DOM.
-  - `js/api.js` — Модуль для виконання асинхронних мережевих запитів (`fetch`, `async/await`) до OMDb.
-  - `js/movies.js` — Початковий дефолтний масив фільмів для першого старту додатку.
-  - `js/helpers.js` — Допоміжні загальні утиліти (генерація унікальних ID, функція `debounce`).
-  - `js/validation.js` — Чисті логічні перевірки форми на дублікати фільмів та роки випуску.
+Only the main interface page and documentation stay in the root folder. All helper files are organized into folders:
 
-## 🔗 Посилання на Live Demo
+* `index.html` — Semantic page and form structure without inline styles (located in the root).
+* `README.md` — Main guide, overview, and project documentation (located in the root).
+* `css/` — Dedicated folder for styles:
+  * `css/style.css` — Global styles, responsive media queries, animations, and dark theme classes.
+* `js/` — Isolated folder for app logic and ES modules:
+  * `js/script.js` — Main entry point that initializes and starts the app.
+  * `js/events.js` — Keyboard, mouse, and tab-switching event handlers that connect modules together.
+  * `js/state.js` — Isolated data array management, state saving, and clean `localStorage` handling.
+  * `js/render.js` — Renders UI elements, movie cards, toasts, and loading messages in the DOM.
+  * `js/api.js` — Handles asynchronous network requests (`fetch`, `async/await`) to OMDb.
+  * `js/movies.js` — Default starting array of movies for the first app launch.
+  * `js/helpers.js` — General helper utilities (generating unique IDs, `debounce` function).
+  * `js/validation.js` — Pure logic checks for the form (duplicate movies and valid release years).
 
-Побачити проект у дії та протестувати його роботу наживо можна на GitHub Pages: https://reshetovadarina.github.io/movie-wishlist/
+## 🔗 Live Demo
 
-## 🔑 Примітка про API-ключ
+You can see the project in action and test it live on GitHub Pages: 
+https://reshetovadarina.github.io/movie-wishlist/
 
-У цьому проекті для виконання запитів використовується безкоштовний API-ключ.
-Він навмисно залишений відкритим у файлі `api.js` та збережений у публічному репозиторії, оскільки:
+## 🔑 Note on the API Key
 
-1. Це навчальний некомерційний проект з обмеженими лімітами запитів на добу.
-2. Ключ не містить приватних платіжних або персональних даних розробника.
-3. Проект розгортається на GitHub Pages як статичний сайт (без бекенду), де будь-які ключі все одно будуть видимі у вкладці Network браузера користувача.
+This project uses a free API key to make requests. It is intentionally left public in `api.js` and stored in a public repository because:
+* This is a non-commercial learning project with daily request limits.
+* The key does not contain any private billing or personal developer data.
+* The project is hosted on GitHub Pages as a static site (without a backend), where any API keys would still be visible in the browser's Network tab.
