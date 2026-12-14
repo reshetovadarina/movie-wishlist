@@ -4,7 +4,7 @@ A modern modular web app for creating a personal movie wishlist, with search and
 
 ## 📱 Demo
 
-https://github.com/reshetovadarina/movie-wishlist/blob/main/travelweatherplanner.gif
+![Travel Weather Planner Demo](https://github.com/reshetovadarina/movie-wishlist/blob/main/travelweatherplanner.gif)
 
 ## ⚡Features
 
