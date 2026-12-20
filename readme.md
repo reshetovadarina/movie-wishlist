@@ -1,6 +1,6 @@
 # Movie Wishlist 🎬
 
-A modern modular web app for creating a personal movie wishlist, with search and integration with the global **OMDb API** movie database.
+Build and manage your personal watchlist. Search for movies via the **OMDb API** or add them manually, track what you've already seen, and switch between light and dark themes.
 
 ## 📱 Demo
 
