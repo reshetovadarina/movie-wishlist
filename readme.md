@@ -1,6 +1,6 @@
 # Movie Wishlist 🎬
 
-Build and manage your personal watchlist. Search for movies via the **OMDb API** or add them manually, track what you've already seen, and switch between light and dark themes.
+A modern, modular web application built entirely in JavaScript, designed to make it easy to create a personal list of movies you want to watch and quickly search for films in the global OMDb API database.
 
 ## 📱 Demo
 
